@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>My Chess Project</title>
+  </head>
+  <body>
+    <h1>My Custom Chess Project</h1>
+
+    <div class="container">
+      <div class="player-panel black-player" id="black-player">
+        <span>Black</span>
+        <span id="black-status"></span>
+      </div>
+
+      <div class="chessboard"></div>
+
+      <div class="player-panel white-player" id="white-player">
+        <span>White</span>
+        <span id="white-status"></span>
+      </div>
+    </div>
+
+    <div class="result-overlay" id="result-overlay" hidden>
+      <section
+        class="result-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="result-title"
+      >
+        <div class="result-icon" aria-hidden="true">♛</div>
+        <p class="result-eyebrow">game over</p>
+        <h2 id="result-title">white wins!</h2>
+        <p id="result-message" class="result-message">by checkmate</p>
+        <button type="button" id="play-again">play again</button>
+      </section>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
